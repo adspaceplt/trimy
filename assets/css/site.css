@@ -64,6 +64,8 @@
 .pg-row + .pg-row > .wrap::before { content: ""; grid-column: 1 / -1; height: 1px; margin-bottom: 56px; background: var(--rule); }
 .site-premium.pg .pg-row:has(+ .pg-row) { padding-bottom: 56px; }
 
+.site-premium.pg main .h-md.mb24 { margin-bottom: 24px; }
+.site-premium.pg main .hero__grid .btn, .site-premium.pg main h2 + .btn { margin-top: 16px; }
 .pg .prose { max-width: 62ch; }
 .pg .pg-intro { display: grid; grid-template-columns: 1fr 1fr; gap: 0 72px; max-width: none; }
 .pg .pg-intro p { margin: 0; }

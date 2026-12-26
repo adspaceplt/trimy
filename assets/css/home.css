@@ -1,0 +1,84 @@
+/* ==========================================================================
+   Homepage
+   Pump room and engineer's drawing. Real site photos carry the colour.
+   Blue is for actions and gas systems, red only ever means water pipework.
+   Loaded on index.html only, after trimy.css and site.css.
+   ========================================================================== */
+.hm-sec { padding: 96px 0; }
+
+/* ---------- hero ---------- */
+.hm-hero {
+	display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 46vw);
+	min-height: min(720px, calc(100vh - 118px)); background: var(--concrete);
+}
+.hm-hero__text {
+	align-self: center; padding: 56px 64px 56px var(--pad);
+	margin-left: max(0px, calc((100vw - var(--maxw)) / 2));
+}
+.hm-hero h1 { font-size: clamp(44px, 5.1vw, 80px); font-weight: 600; line-height: .96; letter-spacing: -.012em; color: var(--ink); }
+.hm-hero p { margin-top: 24px; max-width: 34em; font-size: 18px; line-height: 1.6; color: var(--body); }
+.hm-hero__act { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 32px; }
+.hm-tel { font-weight: 600; color: var(--ink); padding: 12px 0; }
+.hm-tel span { color: var(--brand); }
+.hm-hero__pic { position: relative; margin: 0; min-height: 100%; }
+.hm-hero__pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+.hm-hero__pic { overflow: hidden; }
+.hm-hero__pic img { transform: scale(1.01); } /* the file has a dark hairline on its edges */
+.hm-hero__pic figcaption {
+	position: absolute; left: 0; bottom: 0; padding: 8px 16px;
+	background: var(--concrete); font-size: 14px; color: var(--body);
+}
+
+.hm-more { display: flex; flex-wrap: wrap; gap: 8px 40px; margin-top: 56px; padding-top: 16px; border-top: 2px solid var(--ink); }
+.hm-more a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-weight: 600; }
+
+/* ---------- buildings ---------- */
+.hm-sect { background: var(--concrete); }
+.hm-sect__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 72px; }
+.hm-sect figure, .hm-work figure { margin: 0; }
+.hm-sect img { width: 100%; height: 600px; object-fit: cover; object-position: 50% 20%; }
+.home main figcaption { font-size: 14px; line-height: 1.45; color: var(--body); }
+.hm-sect figcaption, .hm-work figcaption { margin-top: 8px; }
+.hm-rows { margin-top: 32px; border-top: 1px solid #BCC3C6; }
+.hm-rows li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 24px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid #BCC3C6; }
+.hm-rows strong { font-weight: 600; font-size: 17px; }
+.hm-rows span { font-size: 15px; color: var(--body); }
+
+/* ---------- site photos ---------- */
+.hm-work__grid { display: grid; grid-template-columns: 2.1fr 1fr 1fr; gap: 24px 16px; margin-top: 40px; }
+.hm-work__grid .is-lead { grid-row: span 2; display: flex; flex-direction: column; }
+.hm-work__grid img { width: 100%; height: 340px; object-fit: cover; }
+.hm-work__grid .is-lead img { flex: 1 1 0; min-height: 0; height: auto; object-position: 50% 60%; }
+.hm-video { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; align-items: center; margin-top: 72px; }
+.home .vframe { border-radius: 0; box-shadow: none; }
+.home .vplay { background: none; }
+.home .vplay:hover { background: rgba(10,14,20,.25); }
+.home .vplay__disc { width: 64px; height: 64px; box-shadow: none; }
+.home .vplay:hover .vplay__disc { transform: none; }
+.hm-video p { margin-top: 12px; max-width: 32em; color: var(--body); }
+
+/* ---------- questions ---------- */
+.hm-faq__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 72px; }
+/* ---------- smaller screens ---------- */
+@media (max-width: 1024px) {
+	.hm-sec { padding: 72px 0; }
+	.hm-hero__text { padding: 48px 40px 48px var(--pad); }
+	.hm-sect__grid, .hm-faq__grid { gap: 40px; }
+}
+@media (max-width: 760px) {
+	.hm-sec { padding: 56px 0; }
+	.hm-hero { grid-template-columns: 1fr; min-height: 0; }
+	.hm-hero__text { padding: 40px var(--pad) 32px; }
+	.hm-hero p { font-size: 17px; margin-top: 16px; }
+	.hm-hero__act { margin-top: 24px; gap: 8px 24px; }
+	.hm-hero__pic img { position: static; height: auto; aspect-ratio: 1; }
+	.hm-sect__grid, .hm-faq__grid, .hm-video { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+	.hm-more { flex-direction: column; gap: 0; margin-top: 40px; }
+	.hm-sect img { height: 320px; }
+	.hm-rows li { grid-template-columns: 1fr; gap: 4px; padding: 12px 0; }
+	.hm-work__grid { grid-template-columns: 1fr 1fr; gap: 20px 12px; margin-top: 24px; }
+	.hm-work__grid .is-lead { grid-row: auto; grid-column: 1 / -1; }
+	.hm-work__grid .is-lead img { flex: none; height: 380px; }
+	.hm-work__grid img { height: 230px; }
+	.hm-video { margin-top: 48px; gap: 20px; }
+}

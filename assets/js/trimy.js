@@ -9,7 +9,20 @@
 
 	/* ---------- system drawings: pick a part, or play the sequence ---------- */
 	function initDiagrams() {
+		// drawings live in /assets/drawings/, which robots.txt closes to crawlers
 		Array.prototype.forEach.call(document.querySelectorAll('.dg'), function (dg) {
+			var slot = dg.querySelector('[data-drawing]');
+			if (!slot) return;
+			fetch(slot.getAttribute('data-drawing')).then(function (r) {
+				if (!r.ok) throw new Error(r.status);
+				return r.text();
+			}).then(function (t) {
+				slot.innerHTML = t;
+				wire(dg);
+			}).catch(function () { slot.textContent = 'The drawing could not load. Please refresh the page.'; });
+		});
+
+		function wire(dg) {
 			var svg = dg.querySelector('.rs');
 			var keys = dg.querySelectorAll('button[data-for]');
 			if (!svg || !keys.length) return;
@@ -31,6 +44,7 @@
 				if (timer) clearTimeout(timer);
 				timer = null;
 				svg.classList.remove('is-flow');
+				dg.classList.remove('is-playing');
 				if (play) play.textContent = 'Play the sequence';
 				if (status) status.textContent = '';
 			}
@@ -65,10 +79,11 @@
 				if (timer) { stop(); show([]); return; }
 				picked = '';
 				play.textContent = 'Stop';
+				dg.classList.add('is-playing');
 				run(0);
 			});
 			dg.stopSequence = function () { stop(); picked = ''; show([]); };
-		});
+		}
 
 		Array.prototype.forEach.call(document.querySelectorAll('.dg-tabs'), function (tabs) {
 			var btns = Array.prototype.slice.call(tabs.querySelectorAll('[role="tab"]'));

@@ -1,4 +1,16 @@
+# Pages are open to search engines and AI tools. System drawings are not.
 User-agent: *
 Allow: /
+Disallow: /assets/drawings/
+Disallow: /images/work/video-poster.webp
+Disallow: /images/work/kitchen-3d.webp
+
+User-agent: Googlebot-Image
+Allow: /
+Disallow: /assets/drawings/
+Disallow: /images/work/video-poster.webp
+Disallow: /images/work/kitchen-3d.webp
+Disallow: /images/share/services-fire-suppression-systems.jpg
+Disallow: /images/share/services-wet-chemical-system.jpg
 
 Sitemap: https://trimyfire.com.my/sitemap.xml

@@ -461,3 +461,108 @@
 	.site-premium.pg .hubrow > svg { display: none; }
 	.site-premium.pg .hubrow__t { font-size: 24px; }
 }
+
+/* ==========================================================================
+   Spacing. One golden-ratio scale for every gap: 8 13 21 34 55 89.
+   Columns split 1 : 1.618. Any surface with a background insets its text.
+   ========================================================================== */
+.site-premium.pg { --g1: 8px; --g2: 13px; --g3: 21px; --g4: 34px; --g5: 55px; --g6: 89px; --sec: var(--g6); --head: var(--g4); --col: var(--g5); }
+
+/* sections */
+.site-premium.pg .section, .site-premium.pg .hm-sec, .site-premium.pg .hm-contact { padding-top: var(--sec); padding-bottom: var(--sec); }
+.site-premium.pg .section--flush, .site-premium.pg .pg-row + .pg-row { padding-top: 0; }
+.site-premium.pg .pg-row:has(+ .pg-row) { padding-bottom: var(--g5); }
+.pg .pg-row + .pg-row > .wrap::before { margin-bottom: var(--g5); }
+.site-premium.pg .hm-clients { padding-top: var(--g5); padding-bottom: var(--g5); }
+
+/* heading to content is always the same step */
+.site-premium.pg main .wrap > h2:not(:last-child), .site-premium.pg main .sec-head { margin-bottom: var(--head); }
+.site-premium.pg main .wrap > h2 + *, .site-premium.pg main .sec-head + * { margin-top: 0; }
+.site-premium.pg .pg-row > .wrap > h2:not(:last-child) { margin-bottom: 0; }
+.site-premium.pg main h2 + form { margin-top: var(--head); }
+.site-premium.pg main h2 + .btn { margin-top: var(--g3); }
+.site-premium.pg .dg-band .dg-tabs { margin-bottom: var(--g4); }
+
+/* page heads */
+.site-premium.pg .pg-head__text { padding-top: var(--g5); padding-bottom: var(--g5); }
+.site-premium.pg .pg-head__text > p { margin-top: var(--g3); }
+.site-premium.pg .pg-head__text > p.crumbs { margin: 0 0 var(--g3); }
+.site-premium.pg .pg-head__act, .site-premium.pg .hm-hero__act { margin-top: var(--g4); gap: var(--g2) var(--g3); }
+.site-premium.pg .hm-hero p { margin-top: var(--g3); }
+
+/* columns share one line down the page */
+.pg .pg-row > .wrap, .site-premium.pg .reqsel, .pg .pg-intro { grid-template-columns: minmax(0, 1fr) minmax(0, 1.618fr); column-gap: var(--col); }
+.dg:not(.hm-sys__grid) { grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr); gap: var(--g4) var(--col); }
+.site-premium.pg .hm-sys__grid, .site-premium.pg .hero__grid, .site-premium.pg .hm-contact__grid { column-gap: var(--col); }
+.site-premium.pg .sumcols { gap: var(--g5) var(--col); }
+.site-premium.pg .sumcols--4 { column-gap: var(--g4); }
+.site-premium.pg .grid, .site-premium.pg .grid.g2 { gap: var(--g4) var(--col); }
+.site-premium.pg .steps { gap: var(--g4); }
+.site-premium.pg .sites, .site-premium.pg .product-grid, .pg .photofig, .pg .gal { gap: var(--g3); }
+.site-premium.pg .hublist { gap: var(--g5) var(--g3); }
+
+/* rows that can light up: the text is inset at rest too, so nothing shifts */
+.site-premium.pg .faq__item, .site-premium.pg .faq__item[open] { border-radius: 0; border-bottom: 1px solid var(--rule); }
+.site-premium.pg .faq__item[open] { background: var(--concrete); }
+.site-premium.pg .faq__q { padding: var(--g3); gap: var(--g3); line-height: 1.45; }
+.site-premium.pg .faq__a { max-width: none; padding: 0 var(--g5) var(--g4) var(--g3); font-size: 16px; line-height: 1.618; }
+.site-premium.pg .faq__a p { max-width: 62ch; }
+.site-premium.pg .faq__a p + p { margin-top: var(--g2); }
+.site-premium.pg .dg li > button { gap: var(--g3); padding: var(--g2) var(--g3); }
+.dg.is-playing li > button:not([aria-pressed="true"]):hover { background: none; color: var(--night-text); }
+@media (hover: none) { .dg li > button:not([aria-pressed="true"]):hover { background: none; color: var(--night-text); } }
+.site-premium.pg .dg__play { gap: var(--g3); margin-bottom: var(--g3); }
+.site-premium.pg .dg-band .hm-key { margin-bottom: var(--g4); }
+.site-premium.pg .dg-band .hm-sys__key h3 { margin-bottom: var(--g2); }
+.site-premium.pg .dg-band .hm-legend { margin-top: var(--g3); gap: var(--g1) var(--g3); }
+.site-premium.pg .dg-band .hm-note { margin-top: var(--g2); }
+.site-premium.pg .dg-band .hm-more { margin-top: var(--g5); padding-top: var(--g3); gap: var(--g1) var(--g4); }
+
+/* ruled lists and tables */
+.pg .ticks li, .pg .crow, .pg-links a { padding-top: var(--g2); padding-bottom: var(--g2); }
+.site-premium.pg .pg-table th, .site-premium.pg .pg-table td { padding: var(--g2) var(--g3) var(--g2) 0; }
+.site-premium.pg .spectable th, .site-premium.pg .spectable td { padding: var(--g2) var(--g3) var(--g2) 0; }
+.pg-links { column-gap: var(--col); }
+.pg .reqsel__grid { column-gap: var(--col); }
+
+/* tiles */
+.site-premium.pg .sites li { padding: var(--g3) var(--g3) var(--g4); }
+.sites svg { margin-bottom: var(--g3); }
+.sites span { margin-top: var(--g1); }
+.site-premium.pg .pg-sites .hm-note { margin-top: var(--g3); }
+.site-premium.pg .sumcols > div { padding-top: var(--g3); }
+.site-premium.pg .sumcols ul { margin-top: var(--g2); }
+.site-premium.pg .sumcols li { padding: var(--g1) 0; }
+.site-premium.pg .hublist .hubrow > img { margin-bottom: var(--g3); }
+.site-premium.pg .pitem__body { padding: var(--g3); }
+.pg .pitem__cert { padding: 4px var(--g1); }
+
+@media (max-width: 1024px) {
+	.site-premium.pg { --col: var(--g4); }
+	.dg:not(.hm-sys__grid) { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+	.site-premium.pg { --sec: var(--g5); --head: var(--g3); }
+	.site-premium.pg .pg-row:has(+ .pg-row) { padding-bottom: var(--g4); }
+	.pg .pg-row + .pg-row > .wrap::before { margin-bottom: var(--g2); }
+	.site-premium.pg .pg-head__text { padding-top: var(--g4); padding-bottom: var(--g3); }
+	.site-premium.pg .pg-head__act, .site-premium.pg .hm-hero__act { margin-top: var(--g3); }
+	.pg .pg-row > .wrap, .site-premium.pg .reqsel, .pg .pg-intro { grid-template-columns: minmax(0, 1fr); gap: var(--g3); }
+	.site-premium.pg .sumcols, .site-premium.pg .sumcols--4 { gap: var(--g4); }
+	.site-premium.pg .grid, .site-premium.pg .steps { gap: var(--g4); }
+	.site-premium.pg .sites { gap: var(--g1); }
+	.site-premium.pg .sites li { padding: var(--g3); column-gap: var(--g3); }
+	.sites svg { margin: 0; }
+	.site-premium.pg .product-grid, .pg .photofig, .pg .gal { gap: var(--g2); }
+	.site-premium.pg .pitem__body { padding: var(--g2); }
+	.site-premium.pg .hublist { gap: var(--g4) var(--g2); }
+	.site-premium.pg .faq__q { padding: var(--g3) var(--g2); }
+	.site-premium.pg .faq__a { padding: 0 var(--g2) var(--g3); }
+	.site-premium.pg .dg li > button { padding: var(--g2); }
+	.pg-links { column-gap: 0; }
+}
+
+/* drawings are loaded from a folder closed to crawlers */
+.rs-slot { width: 100%; }
+.dg-band .rs .rs-mark { fill: var(--night-text); opacity: .75; font-size: 13px; }
+@media (min-width: 761px) { .site-premium.pg .pg-head__lines { padding-left: var(--g5); } }

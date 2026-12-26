@@ -7,6 +7,92 @@
 
 	var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+	/* ---------- system drawings: pick a part, or play the sequence ---------- */
+	function initDiagrams() {
+		Array.prototype.forEach.call(document.querySelectorAll('.dg'), function (dg) {
+			var svg = dg.querySelector('.rs');
+			var keys = dg.querySelectorAll('button[data-for]');
+			if (!svg || !keys.length) return;
+			var parts = svg.querySelectorAll('[data-k]');
+			var play = dg.querySelector('[data-play]');
+			var status = dg.querySelector('.dg__play p');
+			var picked = '', timer = null;
+
+			function show(list) {
+				svg.classList.toggle('has-sel', list.length > 0);
+				Array.prototype.forEach.call(parts, function (p) {
+					p.classList.toggle('is-on', list.indexOf(p.getAttribute('data-k')) > -1);
+				});
+				Array.prototype.forEach.call(keys, function (b) {
+					b.setAttribute('aria-pressed', list.indexOf(b.getAttribute('data-for')) > -1 ? 'true' : 'false');
+				});
+			}
+			function stop() {
+				if (timer) clearTimeout(timer);
+				timer = null;
+				svg.classList.remove('is-flow');
+				if (play) play.textContent = 'Play the sequence';
+				if (status) status.textContent = '';
+			}
+			function pick(k) {
+				stop();
+				picked = picked === k ? '' : k;
+				show(picked ? [picked] : []);
+			}
+			Array.prototype.forEach.call(keys, function (b) {
+				var k = b.getAttribute('data-for');
+				b.addEventListener('click', function () { pick(k); });
+				b.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse' && !timer) show([k]); });
+				b.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && !timer) show(picked ? [picked] : []); });
+			});
+			Array.prototype.forEach.call(svg.querySelectorAll('.rs-tag'), function (t) {
+				t.addEventListener('click', function () { pick(t.getAttribute('data-k')); });
+			});
+			if (!play) return;
+			var steps = dg.getAttribute('data-seq').split('|').map(function (s) {
+				var i = s.indexOf(':'), ks = s.slice(0, i);
+				return { flow: ks.indexOf('*') > -1, keys: ks.replace('*', '').split(','), text: s.slice(i + 1) };
+			});
+			function run(i) {
+				if (i >= steps.length) { stop(); show([]); return; }
+				var s = steps[i];
+				show(s.keys);
+				svg.classList.toggle('is-flow', s.flow);
+				status.textContent = (i + 1) + ' of ' + steps.length + '. ' + s.text;
+				timer = setTimeout(function () { run(i + 1); }, s.flow ? 4000 : 2400);
+			}
+			play.addEventListener('click', function () {
+				if (timer) { stop(); show([]); return; }
+				picked = '';
+				play.textContent = 'Stop';
+				run(0);
+			});
+			dg.stopSequence = function () { stop(); picked = ''; show([]); };
+		});
+
+		Array.prototype.forEach.call(document.querySelectorAll('.dg-tabs'), function (tabs) {
+			var btns = Array.prototype.slice.call(tabs.querySelectorAll('[role="tab"]'));
+			function select(btn) {
+				btns.forEach(function (b) {
+					var on = b === btn, panel = document.getElementById(b.getAttribute('aria-controls'));
+					b.setAttribute('aria-selected', on ? 'true' : 'false');
+					b.tabIndex = on ? 0 : -1;
+					panel.hidden = !on;
+					if (panel.stopSequence) panel.stopSequence();
+				});
+			}
+			btns.forEach(function (b, i) {
+				b.addEventListener('click', function () { select(b); });
+				b.addEventListener('keydown', function (e) {
+					if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+					var n = btns[(i + (e.key === 'ArrowRight' ? 1 : btns.length - 1)) % btns.length];
+					select(n); n.focus();
+				});
+			});
+			select(btns[0]);
+		});
+	}
+
 	/* ---------- mobile navigation ---------- */
 	function initNav() {
 		var toggle = document.querySelector('.navtoggle');
@@ -253,7 +339,7 @@
 	}
 
 	function init() {
-		initNav(); initHeader(); initReveal(); initForm(); initCounters(); initVideo(); initGalleries();
+		initNav(); initHeader(); initReveal(); initForm(); initCounters(); initVideo(); initGalleries(); initDiagrams();
 	}
 
 	if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

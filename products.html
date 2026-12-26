@@ -26,12 +26,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="/assets/css/trimy.css?v=11">
+<link rel="stylesheet" href="/assets/css/trimy.css?v=12">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://trimyfire.com.my/"},{"@type":"ListItem","position":2,"name":"Products","item":"https://trimyfire.com.my/products"}]}
 </script>
 </head>
-<body class="site-premium">
+<body class="site-premium pg">
 <a class="skip" href="#main">Skip to content</a>
 
 <div class="ubar">
@@ -102,20 +103,23 @@
 
 <main id="main">
 
-<section class="pbanner">
-  <img class="pbanner__bg" src="/images/products-banner.jpg" alt="" aria-hidden="true">
-  <div class="wrap"><div class="pbanner__inner">
+<section class="pg-head">
+  <div class="pg-head__text">
     <p class="crumbs"><a href="/">Home</a> &nbsp;/&nbsp; Products</p>
-    <h1 class="h-xl">Fire Protection Products</h1>
-    <p>Everything from complete building systems to a single fire extinguisher. Choose a category below.</p>
-  </div></div>
+    <h1>Fire Protection Products</h1>
+    <p>Fire extinguishers, blankets, detectors, signage and EV fire equipment, delivered across Johor. For installed systems, see <a href="/services/fire-protection-systems">fire protection systems</a>.</p>
+  </div>
+  <figure class="pg-head__pic is-low">
+    <img src="/images/work/extinguisher-row-indoor.webp" width="676" height="900" alt="Row of red fire extinguishers under an office counter" fetchpriority="high">
+  </figure>
 </section>
 
 <section class="section section--tight" id="range">
   <div class="wrap">
     <h2>Browse the range</h2>
-    <div class="hublist" data-reveal>
+    <div class="hublist hublist--pic">
       <a class="hubrow" href="/products/fire-extinguishers">
+        <img src="/images/products/co2-extinguisher.webp" alt="" loading="lazy" decoding="async">
         <span class="hubrow__txt">
           <span class="hubrow__t">Fire Extinguishers</span>
           <span class="hubrow__d">The full range: 1KG to 9KG, blankets, detectors, signage and Bomba licence work</span>
@@ -123,6 +127,7 @@
         <svg class="hubrow__a" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <a class="hubrow" href="/products/fire-extinguishers-1kg">
+        <img src="/images/products/eversafe-extinguisher-1kg.webp" alt="" loading="lazy" decoding="async">
         <span class="hubrow__txt">
           <span class="hubrow__t">Fire Extinguisher 1KG</span>
           <span class="hubrow__d">ABC dry powder for cars, motorcycles and small offices</span>
@@ -130,6 +135,7 @@
         <svg class="hubrow__a" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <a class="hubrow" href="/products/fire-extinguishers-3kg">
+        <img src="/images/products/eversafe-extinguisher-3kg.webp" alt="" loading="lazy" decoding="async">
         <span class="hubrow__txt">
           <span class="hubrow__t">Fire Extinguisher 3KG</span>
           <span class="hubrow__d">ABC dry powder for shoplots, offices, workshops and commercial vehicles</span>
@@ -137,6 +143,7 @@
         <svg class="hubrow__a" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <a class="hubrow" href="/products/fire-extinguishers-maintenance">
+        <img src="/images/products/eversafe-extinguisher-stands.webp" alt="" loading="lazy" decoding="async">
         <span class="hubrow__txt">
           <span class="hubrow__t">Extinguisher Servicing and Refilling</span>
           <span class="hubrow__d">Annual inspection, refilling and records kept ready for inspection</span>
@@ -144,6 +151,7 @@
         <svg class="hubrow__a" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <a class="hubrow" href="/products/ev-fire-safety">
+        <img src="/images/products/rescuee-eev9.webp" alt="" loading="lazy" decoding="async">
         <span class="hubrow__txt">
           <span class="hubrow__t">EV Fire Safety</span>
           <span class="hubrow__d">EV rated extinguishers and mobile units for electric vehicle fires</span>
@@ -151,6 +159,7 @@
         <svg class="hubrow__a" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
       <a class="hubrow" href="/products/ev-fire-blanket">
+        <img src="/images/products/rescuee-ev-fire-blanket.webp" alt="" loading="lazy" decoding="async">
         <span class="hubrow__txt">
           <span class="hubrow__t">EV Fire Blanket</span>
           <span class="hubrow__d">Containment blanket for electric vehicle and lithium battery fires</span>
@@ -159,39 +168,15 @@
       </a>
     </div></div>
 </section>
-<section class="section">
-  <div class="wrap">
-    <div class="grid g3" data-reveal-group style="align-items:stretch">
-<a class="pcat" href="/services/fire-protection-systems">
-        <h3>Fire Protection Systems</h3>
-        <p>Complete building systems, installation through to Bomba certification.</p>
-        <ul><li>Installation of new systems</li><li>Fire suppression systems</li><li>Maintenance and servicing</li><li>Fire safety consultation</li><li>Fire safety training</li></ul>
-        <span class="btn btn--primary">View Fire Protection Systems <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-<a class="pcat" href="/products/fire-extinguishers">
-        <h3>Fire Extinguishers</h3>
-        <p>Portable equipment, signage and Bomba licence work for any premises.</p>
-        <ul><li>Fire extinguisher 1KG, 3KG, 9KG</li><li>Fire extinguisher stands and signage</li><li>Fire blanket and smoke detector</li><li>Emergency key box</li><li>New and renewal Bomba licence</li></ul>
-        <span class="btn btn--primary">View Fire Extinguishers <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-<a class="pcat" href="/products/ev-fire-safety">
-        <h3>EV Fire Safety</h3>
-        <p>Equipment for electric vehicle and lithium battery fires.</p>
-        <ul><li>EV fire blanket, SIRIM approved</li><li>For car parks and workshops</li><li>For logistics and EV charging bays</li></ul>
-        <span class="btn btn--primary">View EV Fire Safety <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      </a>
-    </div>
-  </div>
-</section>
 
 <section class="section section--alt">
   <div class="wrap">
-    <div class="grid g3" data-reveal-group>
-      <div class="spec"><div class="spec__ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.4h8l4 4V20a1.4 1.4 0 0 1-1.4 1.4H6.5A1.4 1.4 0 0 1 5.1 20V4.8a1.4 1.4 0 0 1 1.4-1.4Z" stroke="#6B7480" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 3.5V8h4.3" stroke="#6B7480" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.8 14.4 2 2 4-4.2" stroke="#6B7480" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div>
+    <div class="grid g3">
+      <div class="spec"><div>
         <h3>Bomba compliant</h3><p class="small">Everything we supply is documented for inspection.</p></div></div>
-      <div class="spec"><div class="spec__ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.6" stroke="#6B7480" stroke-width="1.7"/><path d="M12 7.2v5l3.3 2" stroke="#6B7480" stroke-width="1.7" stroke-linecap="round"/></svg></div><div>
+      <div class="spec"><div>
         <h3>Servicing included</h3><p class="small">Refill, pressure testing and licence renewal.</p></div></div>
-      <div class="spec"><div class="spec__ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.6 7.8 12 3.6l8.4 4.2v8.4L12 20.4l-8.4-4.2V7.8Z" stroke="#6B7480" stroke-width="1.7" stroke-linejoin="round"/><path d="M3.6 7.8 12 12m0 8.4V12m8.4-4.2L12 12" stroke="#6B7480" stroke-width="1.7" stroke-linejoin="round"/></svg></div><div>
+      <div class="spec"><div>
         <h3>Delivered to site</h3><p class="small">Single units or contract volumes across Johor.</p></div></div>
     </div>
   </div>
@@ -199,12 +184,12 @@
 
 <section class="section">
   <div class="wrap">
-    <div class="reqsel" data-reveal>
+    <div class="reqsel">
       <div class="reqsel__head">
         <h2 class="h-lg">What do you need?</h2>
         <p>Pick the one closest to your situation. It opens WhatsApp with the details already written, so you only add your building and location.</p>
       </div>
-      <div class="reqsel__grid"><a class="reqsel__opt" href="https://wa.me/60127799808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Fire%20protection%20system%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span class="reqsel__ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20V9.4L12 3.6l8 5.8V20" stroke="#053097" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 20v-5.4h5.6V20" stroke="#053097" stroke-width="1.8" stroke-linejoin="round"/><path d="M2.4 10.6 12 3.4l9.6 7.2" stroke="#053097" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><span class="t">Fire protection system</span><span class="d">New build, retrofit or upgrade</span></span></a><a class="reqsel__opt" href="https://wa.me/60127799808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Fire%20suppression%20system%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span class="reqsel__ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M10 21h4l-.6-7h-2.8L10 21Z" stroke="#053097" stroke-width="1.8" stroke-linejoin="round"/><path d="M10.6 14h2.8l.5-3.2h-3.8l.5 3.2Z" stroke="#053097" stroke-width="1.8" stroke-linejoin="round"/><path d="M12 7.6V3.4M8.4 8.2 6 5.6m9.6 2.6L18 5.6" stroke="#053097" stroke-width="1.8" stroke-linecap="round"/></svg></span><span><span class="t">Fire suppression system</span><span class="d">Server room, kitchen, plant room</span></span></a><a class="reqsel__opt" href="https://wa.me/60127799808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Maintenance%20and%20servicing%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span class="reqsel__ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15.2 3.6a4.6 4.6 0 0 0-1.4 7.7L5 20.1a1.8 1.8 0 0 0 2.5 2.5l8.8-8.8a4.6 4.6 0 0 0 5.3-7.1l-2.8 2.8-2.5-.6-.6-2.5 2.8-2.8a4.6 4.6 0 0 0-3.3 0Z" stroke="#053097" stroke-width="1.7" stroke-linejoin="round"/></svg></span><span><span class="t">Maintenance and servicing</span><span class="d">Existing system, scheduled works</span></span></a><a class="reqsel__opt" href="https://wa.me/601155597808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Bomba%20licence%20or%20renewal%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span class="reqsel__ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.5 3.4h8l4 4V20a1.4 1.4 0 0 1-1.4 1.4H6.5A1.4 1.4 0 0 1 5.1 20V4.8a1.4 1.4 0 0 1 1.4-1.4Z" stroke="#6B7480" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 3.5V8h4.3" stroke="#6B7480" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.8 14.4 2 2 4-4.2" stroke="#6B7480" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><span class="t">Bomba licence or renewal</span><span class="d">New application or annual renewal</span></span></a><a class="reqsel__opt" href="https://wa.me/601155597808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Fire%20extinguishers%20and%20equipment%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span class="reqsel__ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 4.4h2.3l2.2 10.4h9.6l2-7.2H6.2" stroke="#053097" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="9.4" cy="19" r="1.5" stroke="#053097" stroke-width="1.8"/><circle cx="16.6" cy="19" r="1.5" stroke="#053097" stroke-width="1.8"/></svg></span><span><span class="t">Fire extinguishers and equipment</span><span class="d">Purchase or refill</span></span></a><a class="reqsel__opt" href="https://wa.me/601155597808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Something%20else%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span class="reqsel__ic"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="4.4" width="14" height="16.2" rx="1.8" stroke="#053097" stroke-width="1.8"/><path d="M9.2 4.4V3.2a1 1 0 0 1 1-1h3.6a1 1 0 0 1 1 1v1.2" stroke="#053097" stroke-width="1.8" stroke-linejoin="round"/><path d="m8.8 12.6 1.8 1.8 3.8-3.8" stroke="#053097" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><span class="t">Something else</span><span class="d">Not sure which applies</span></span></a></div>
+      <div class="reqsel__grid"><a class="reqsel__opt" href="https://wa.me/60127799808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Fire%20protection%20system%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span><span class="t">Fire protection system</span><span class="d">New build, retrofit or upgrade</span></span></a><a class="reqsel__opt" href="https://wa.me/60127799808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Fire%20suppression%20system%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span><span class="t">Fire suppression system</span><span class="d">Server room, kitchen, plant room</span></span></a><a class="reqsel__opt" href="https://wa.me/60127799808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Maintenance%20and%20servicing%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span><span class="t">Maintenance and servicing</span><span class="d">Existing system, scheduled works</span></span></a><a class="reqsel__opt" href="https://wa.me/601155597808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Bomba%20licence%20or%20renewal%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span><span class="t">Bomba licence or renewal</span><span class="d">New application or annual renewal</span></span></a><a class="reqsel__opt" href="https://wa.me/601155597808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Fire%20extinguishers%20and%20equipment%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span><span class="t">Fire extinguishers and equipment</span><span class="d">Purchase or refill</span></span></a><a class="reqsel__opt" href="https://wa.me/601155597808?text=Hello%20Trimy%20Fire%20Tech%2C%0A%0AEnquiry%3A%20Something%20else%0A%0ABuilding%20or%20premises%3A%0ALocation%3A%0AWhen%20needed%3A%0A" target="_blank" rel="noopener"><span><span class="t">Something else</span><span class="d">Not sure which applies</span></span></a></div>
       <p class="reqsel__foot">Prefer email? <a href="mailto:enquiry@trimyfire.com.my">enquiry@trimyfire.com.my</a> &nbsp;&middot;&nbsp; Products &amp; General Office Hotline <a href="tel:+601155597808"><span class="nw">+6011 5559 7808</span></a></p>
     </div>
   </div>

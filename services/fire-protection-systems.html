@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Public+Sans:wght@400;500;600;700&amp;display=swap">
 <link rel="stylesheet" href="/assets/css/trimy.css?v=12">
-<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://trimyfire.com.my/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://trimyfire.com.my/services"},{"@type":"ListItem","position":3,"name":"Fire Protection Systems","item":"https://trimyfire.com.my"}]}
 </script>
@@ -123,14 +123,14 @@
   <div class="wrap">
     <div class="prose pg-intro">
       <p>Every system must be designed together, installed to the approved drawings, tested and certified before the building can be occupied.</p>
-      <p>We do this for factories, warehouses, shopping centres, offices and hospitals across Johor.</p>
+      <p>We do this for malls, data centres, factories, warehouses, offices, hospitals and schools across Johor.</p>
       </div>
   </div>
 </section>
-<section class="section">
+<section class="section dg-band">
   <div class="wrap">
     <h2>Where each system sits</h2>
-    <div class="hm-sys__grid">
+    <div class="hm-sys__grid dg">
       <div class="hm-sys__draw">
         <svg class="rs" viewBox="0 0 560 632" role="img" aria-labelledby="rs-t rs-d">
 <title id="rs-t">Section through a building showing where each fire system sits</title>
@@ -152,35 +152,31 @@
 <g class="rs-gas" data-k="F"><path d="M348 112V60h140M388 60v8M438 60v8M488 60v8M382 70h12M432 70h12M482 70h12"/><path class="rs-solid" d="M341 116q0-6 7-6t7 6v49h-14zM359 116q0-6 7-6t7 6v49h-14z"/><path d="M366 112V60"/></g>
 <g class="rs-gas" data-k="G"><path d="M356 240v-44h88M404 196v14M444 196v14M398 212h12M438 212h12"/><path class="rs-solid" d="M348 246q0-6 8-6t8 6v26h-16z"/></g>
 <g class="rs-room"><text x="180" y="116">Offices</text><text x="528" y="156" text-anchor="end">Server</text><text x="180" y="243">Shop</text><text x="528" y="186" text-anchor="end">Kitchen</text><text x="180" y="344">Warehouse</text><text x="176" y="524">Pump room</text><text x="435" y="584" text-anchor="middle">Water tank</text></g>
-<g class="rs-tag"><circle cx="506" cy="412" r="13"/><text x="506" y="417.5">A</text></g><g class="rs-tag"><circle cx="235" cy="88" r="13"/><text x="235" y="93.5">B</text></g><g class="rs-tag"><circle cx="143" cy="412" r="13"/><text x="143" y="417.5">C</text></g><g class="rs-tag"><circle cx="40" cy="428" r="13"/><text x="40" y="433.5">D</text></g><g class="rs-tag"><circle cx="244" cy="556" r="13"/><text x="244" y="561.5">E</text></g><g class="rs-tag"><circle cx="508" cy="96" r="13"/><text x="508" y="101.5">F</text></g><g class="rs-tag"><circle cx="500" cy="222" r="13"/><text x="500" y="227.5">G</text></g>
+<g class="rs-tag" data-k="A"><circle cx="506" cy="412" r="13"/><text x="506" y="417.5">A</text></g><g class="rs-tag" data-k="B"><circle cx="235" cy="88" r="13"/><text x="235" y="93.5">B</text></g><g class="rs-tag" data-k="C"><circle cx="143" cy="412" r="13"/><text x="143" y="417.5">C</text></g><g class="rs-tag" data-k="D"><circle cx="40" cy="428" r="13"/><text x="40" y="433.5">D</text></g><g class="rs-tag" data-k="E"><circle cx="244" cy="556" r="13"/><text x="244" y="561.5">E</text></g><g class="rs-tag" data-k="F"><circle cx="508" cy="96" r="13"/><text x="508" y="101.5">F</text></g><g class="rs-tag" data-k="G"><circle cx="500" cy="222" r="13"/><text x="500" y="227.5">G</text></g>
 </svg>
         <ul class="hm-legend"><li class="is-water">Water</li><li class="is-gas">Gas or wet chemical</li><li class="is-det">Detection and alarm</li></ul>
       <p class="hm-note">For illustration only. It does not represent the exact systems installed.</p>
       </div>
       <div class="hm-sys__key">
         <ul class="hm-key">
-          <li data-for="A"><b>A</b><span><strong>Fire alarm and detection</strong> Panels, smoke and heat detectors, call points</span></li>
-          <li data-for="B"><b>B</b><span><strong>Sprinklers</strong> Pipework, valve sets and flow monitoring</span></li>
-          <li data-for="C"><b>C</b><span><strong>Hose reels</strong> On each floor, with pumps and pipework</span></li>
-          <li data-for="D"><b>D</b><span><strong>Hydrants</strong> External and internal hydrants</span></li>
-          <li data-for="E"><b>E</b><span><strong>Pump room and tank</strong> Water supply for the systems above</span></li>
+          <li><button type="button" data-for="A" aria-pressed="false"><b>A</b><span><strong>Fire alarm and detection</strong> Panels, smoke and heat detectors, call points</span></button></li>
+          <li><button type="button" data-for="B" aria-pressed="false"><b>B</b><span><strong>Sprinklers</strong> Pipework, valve sets and flow monitoring</span></button></li>
+          <li><button type="button" data-for="C" aria-pressed="false"><b>C</b><span><strong>Hose reels</strong> On each floor, with pumps and pipework</span></button></li>
+          <li><button type="button" data-for="D" aria-pressed="false"><b>D</b><span><strong>Hydrants</strong> External and internal hydrants</span></button></li>
+          <li><button type="button" data-for="E" aria-pressed="false"><b>E</b><span><strong>Pump room and tank</strong> Water supply for the systems above</span></button></li>
         </ul>
         <p>F and G are <a href="/services/fire-suppression-systems">fire suppression systems</a>, which protect a single room.</p>
       </div>
     </div>
   </div>
 </section>
-<section class="section pg-row">
+<section class="section pg-sum">
   <div class="wrap">
     <h2>Systems we design and install</h2>
-    <div class="crows">
-        <div class="crow"><p>Fire alarm and detection: control panels, smoke and heat detectors, manual call points, sounders and beacons.</p></div>
-        <div class="crow"><p>Automatic sprinkler systems: wet and dry pipe, pumps, valve sets and flow monitoring.</p></div>
-        <div class="crow"><p>Hydrant systems: external and internal hydrants, pillar hydrants, pump rooms and water storage.</p></div>
-        <div class="crow"><p>Hose reel systems and their pumps, tanks and pipework.</p></div>
-        <div class="crow"><p>Portable extinguisher provision and signage.</p></div>
-        <div class="crow"><p>Emergency lighting and exit signage on the escape routes.</p></div>
-      </div>
+    <div class="sumcols sumcols--3"><div><h3>Detection and alarm</h3><ul><li>Control panels</li><li>Smoke and heat detectors</li><li>Manual call points</li><li>Sounders and beacons</li></ul></div>
+<div><h3>Water systems</h3><ul><li>Wet and dry pipe sprinklers</li><li>External and internal hydrants</li><li>Hose reels</li><li>Pumps, tanks and valve sets</li></ul></div>
+<div><h3>Escape routes</h3><ul><li>Emergency lighting</li><li>Exit signage</li><li>Portable extinguishers</li></ul></div>
+</div>
   </div>
 </section>
 <section class="section">
@@ -208,18 +204,6 @@
         <h3>Maintenance</h3><p class="small">Scheduled servicing under contract.</p>
       </div>
     </div>
-  </div>
-</section>
-<section class="section pg-row">
-  <div class="wrap">
-    <h2>Where we work</h2>
-    <ul class="ticks">
-        <li><span>Factories and manufacturing plants across Kulai, Senai and the Iskandar corridor.</span></li>
-        <li><span>Warehouses and logistics facilities, including racked storage that changes the sprinkler design.</span></li>
-        <li><span>Shopping centres, retail and food and beverage premises.</span></li>
-        <li><span>Offices, hospitals, clinics and educational buildings.</span></li>
-        <li><span>Data centres and plant rooms.</span></li>
-    </ul>
   </div>
 </section>
 <section class="section">
@@ -336,6 +320,6 @@
 
 <a class="wa-float" href="https://wa.me/601155597808?text=Hello%20Trimy%20Fire%20Tech%2C%20I%27d%20like%20to%20enquire%20about%20fire%20protection%20works." target="_blank" rel="noopener" aria-label="Chat on WhatsApp" style="color:#fff"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.4A10 10 0 1 0 12 2Zm5.6 14.1c-.24.67-1.4 1.28-1.93 1.32-.5.04-.98.22-3.3-.7-2.77-1.1-4.53-3.94-4.67-4.13-.13-.19-1.11-1.5-1.11-2.86 0-1.36.7-2.02.95-2.3.25-.27.55-.34.73-.34h.52c.17 0 .4-.06.62.48.24.57.8 1.98.87 2.12.07.14.11.3.02.49-.09.19-.14.3-.27.47-.14.16-.29.36-.41.48-.14.14-.28.28-.12.55.16.27.72 1.19 1.55 1.93 1.07.95 1.97 1.25 2.24 1.39.27.14.43.11.59-.07.16-.19.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.6.75 1.87.89.27.14.45.2.52.32.07.11.07.66-.17 1.33Z"/></svg></a>
 
-<script src="/assets/js/trimy.js?v=11"></script>
+<script src="/assets/js/trimy.js?v=12"></script>
 </body>
 </html>
